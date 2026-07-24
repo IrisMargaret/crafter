@@ -1,0 +1,6 @@
+.idea/
+.venv/
+.venv-python312-broken/
+__pycache__/
+logs/
+.tmp-run-logs/
